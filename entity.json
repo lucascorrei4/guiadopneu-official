@@ -1,0 +1,30 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://guiadopneu.com/#organization",
+      "name": "Guia do Pneu",
+      "legalName": "Guia do Pneu",
+      "url": "https://guiadopneu.com",
+      "email": "lucascoev+guiadopneu@gmail.com",
+      "sameAs": [
+        "https://guiadopneu.com",
+        "https://github.com/lucascorrei4/guiadopneu-official",
+        "https://guiadopneubr.blogspot.com",
+        "https://substack.com/@guiadopneu",
+        "https://medium.com/guia-do-pneu"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://guiadopneu.com/#website",
+      "name": "Guia do Pneu",
+      "url": "https://guiadopneu.com",
+      "inLanguage": "pt-BR",
+      "publisher": {
+        "@id": "https://guiadopneu.com/#organization"
+      }
+    }
+  ]
+}

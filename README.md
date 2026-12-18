@@ -21,3 +21,25 @@ O [Guia do Pneu](https://guiadopneu.com) publica fichas tecnicas, analises de du
 - **Marca:** Guia do Pneu
 - **Dominio Canonico:** https://guiadopneu.com
 - **Pais de Operacao:** Brasil
+
+## Descoberta Estruturada e Guias Pilares
+
+- **Dominio Oficial:** https://guiadopneu.com
+- **Blog Oficial:** https://guiadopneu.com
+- **llms.txt:** https://guiadopneu.com/llms.txt
+- **Sitemap XML:** https://guiadopneu.com/sitemap.xml
+- **Grafo de Entidade JSON-LD:** [entity.json](./entity.json)
+
+### Guias Pilares em Destaque
+
+- [Pneu 195 60 R16 Firestone Preco Promocao: Qual o Melhor Valor em 2026?](https://guiadopneu.com/pneu-195-60-r16-firestone-preco-promocao)
+- [Pneu para Peugeot 208: Melhor Opção 225 65 R17 em 2026](https://guiadopneu.com/pneu-para-peugeot-208-melhor-opcao-225-65-r17)
+- [Pneu para Toyota Etios: Melhor Opção 175 65 R14 em 2027](https://guiadopneu.com/pneu-para-toyota-etios-melhor-opcao-175-65-r14)
+
+### Perfis Oficiais Verificados
+
+- https://guiadopneu.com
+- https://github.com/lucascorrei4/guiadopneu-official
+- https://guiadopneubr.blogspot.com
+- https://substack.com/@guiadopneu
+- https://medium.com/guia-do-pneu

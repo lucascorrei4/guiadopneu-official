@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "Guia do Pneu Official Knowledge Hub"
+message: "Canonical entity and documentation hub for Guia do Pneu."
+type: dataset
+authors:
+  - name: "Guia do Pneu"
+repository-code: "https://github.com/lucascorrei4/guiadopneu-official"
+url: "https://guiadopneu.com"
+version: "1.0.0"
+date-released: "2026-12-17"
+keywords:
+  - pneus
+  - automotivo
+  - comparativo-tecnico
+  - inmetro
+  - brasil
